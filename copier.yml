@@ -5,6 +5,8 @@ title:
 github_repo:
   type: str
   help: How will the git repository be called on GitHub (`user/repo`)?
+  validator: >-
+    {% if not (github_repo | regex_search('^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$')) %}Use the form owner/name.{% endif %}
 
 _subdirectory: "template"
 
