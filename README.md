@@ -10,6 +10,7 @@ The generated templates feature:
 - some basic testing
 - a Nix devshell using flakes
 - a direnv environment to automatically enter the Nix devshell
+- pre-commit hooks, and gitlint to enforce conventional commits
 - a Nix app to use this template without cloning it or installing dependencies
 - a readme
 

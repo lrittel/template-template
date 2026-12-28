@@ -36,7 +36,10 @@
             pkgs = mkPkgs system;
           in
           pkgs.mkShell {
-            packages = requiredTools pkgs;
+            packages = requiredTools pkgs ++ [
+              pkgs.gitlint
+              pkgs.pre-commit
+            ];
 
             shellHook = ''
               echo "Starting development environment..."

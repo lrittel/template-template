@@ -1,0 +1,6 @@
+# See https://jorisroovers.com/gitlint/latest/configuration/ for all options.
+[general]
+# Enforce https://www.conventionalcommits.org/ for commit titles.
+contrib=contrib-title-conventional-commits
+# Conventional commits do not require a body, nor a minimum length for it.
+ignore=body-is-missing,body-min-length
