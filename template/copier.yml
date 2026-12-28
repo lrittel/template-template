@@ -1,5 +1,7 @@
-readme_title:
+project_name:
   type: str
-  help: What should the title of the readme be?
+  help: What is the project called?
+  validator: >-
+    {% if not (project_name | regex_search('^[A-Za-z]([-_A-Za-z0-9]*[A-Za-z0-9])?$')) %}Use letters, digits, - and _ only. Start with a letter and end with a letter or digit.{% endif %}
 
 _subdirectory: "template"

@@ -19,7 +19,7 @@ create-test-projects: clean-test-projects
 
     # Example test case
     just _create-test-project example \
-        --data readme_title="Test case"
+        --data project_name="test-case"
 
 [group("test")]
 _run-test name:
