@@ -1,0 +1,23 @@
+# template-template
+
+<!--
+  Starter file from template-agents (generate_claude_md). Copier never
+  overwrites it on update, so fill it in and keep it current.
+-->
+
+The agent workflow (tickets, agents, git rules) is in `.claude/rules/agent-workflow.md`, which Claude Code loads automatically. This file describes the project itself. The agents rely on it for the layout, the commands, and the code conventions.
+
+## Layout
+
+- <!-- directory -->: <!-- what lives there -->
+- Tests: <!-- where tests live, and how they mirror the source tree -->
+
+## Commands
+
+- `just check` runs every check (tests, lint, typecheck, format check). Run it before you consider work done.
+- <!-- other commands: setup, run, format, docs -->
+
+## Conventions
+
+- Commit messages: <!-- e.g. Conventional Commits -->
+- Code: <!-- required docstrings or doc comments, naming, error handling -->
