@@ -8,7 +8,7 @@ _create_docker_volume:
 [positional-arguments]
 [no-cd]
 _run-in-docker *ARGS: _create_docker_volume
-    "{{ docker }}" container run --rm -it \
+    "{{ docker }}" container run --rm -i $(test -t 0 && echo --tty) \
         --volume "$PWD:/work" \
         --volume "{{ docker_volume }}:/nix" \
         --workdir "/work" \
@@ -20,6 +20,10 @@ _run-in-docker *ARGS: _create_docker_volume
 [no-cd]
 _copier *ARGS:
     just _run-in-docker copier "$@"
+
+# Runs every check.
+[group("test")]
+check: run-tests
 
 [group("test")]
 clean-test-projects:
