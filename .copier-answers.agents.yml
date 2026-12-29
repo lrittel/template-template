@@ -1,0 +1,12 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: e2dd05e
+_src_path: gh:lrittel/template-agents
+check_command: just check
+disable_commit_signing: true
+generate_claude_md: true
+github_repo: lrittel/template-template
+planning_docs: false
+project_name: template-template
+trunk_branch: main
+update_command: nix run github:lrittel/templates -- update
+use_worktrunk: false
